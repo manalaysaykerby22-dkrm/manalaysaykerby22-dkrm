@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Can I Court You?</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            padding: 20px;
+        }
+
+        .container {
+            background: #ffffff;
+            width: 100%;
+            max-width: 400px;
+            padding: 30px 20px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            position: relative;
+        }
+
+        h1 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: #ff4d6d;
+        }
+
+        p {
+            font-size: 16px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .question {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        .yes {
+            background-color: #ff4d6d;
+            color: white;
+        }
+
+        .yes:hover {
+            background-color: #e63956;
+        }
+
+        .no {
+            background-color: #dfe4ea;
+        }
+
+        #response {
+            margin-top: 20px;
+            font-size: 16px;
+            color: #2f3542;
+            display: none;
+        }
+
+        /* Mobile Responsive Adjustments */
+        @media (max-width: 480px) {
+            .container {
+                padding: 25px 15px;
+            }
+
+            h1 {
+                font-size: 20px;
+            }
+
+            .question {
+                font-size: 18px;
+            }
+
+            button {
+                width: 100%;
+                margin-top: 10px;
+            }
+
+            .buttons {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Henloo Bebi</h1>
+    <p>first of all I'm so kucky to know you more, like super swerte ko kasi nakilala kita and ang swerte ko rin since napansin mo ako even tho super papansin ng chat ko sayo that time. Nung una super gusto kitang makilala ganonn then as time goes by habang nakikilala kita na realize ko na hnd ka naman mahirap mahalin and sa mga nalaman ko about sa past mo mas gusto kong I treat ikaw ng tama syempre ayoko naman I pa feel sayo yung about sa past mo ganon. So ayun nga habang lumalabas labas tayo mas nakikilala kita and I really really admire you like gusto ko is kung ano ka hnd lang sakin kung di sa ibang tao pa ganon ik na meron pa akong mga hnd alam sayo but willing akong mas kilalanin ka pa ganon. Uhmm so rn gusto kong maging clear sayo yung lahat like yung nararamdaman ko ganon, I like youu gusto ko lang malaman mo na yan yung nararamdaman ko towards you, ayoko kasi yung manghuhula ka sa actions ko ganon so mas better if clear sayo. Btw bebi, have something special to ask you...</p>
+
+    <div class="question">Can I court you?</div>
+
+    <div class="buttons">
+        <button class="yes" onclick="sayYes()">Yes 💕</button>
+        <button class="no" onmouseover="moveButton(this)">No 😅</button>
+    </div>
+
+    <div id="response"></div>
+</div>
+
+<script>
+    function sayYes() {
+        const response = document.getElementById("response");
+        response.style.display = "block";
+        response.innerHTML = "Thank you for giving me a chance. I promise to respect you, value you, and make you smile every day 😊";
+    }
+
+    function moveButton(button) {
+        if (window.innerWidth > 768) {
+            const x = Math.floor(Math.random() * 200) - 100;
+            const y = Math.floor(Math.random() * 200) - 100;
+            button.style.position = "relative";
+            button.style.left = x + "px";
+            button.style.top = y + "px";
+        }
+    }
+</script>
+
+</body>
+</html>
